@@ -1,0 +1,37 @@
+ZS RF Lab — GR 1.1 (Greek lab edition)
+Zouboulias Solutions RF Department, 29 December 2026
+Web publication: 30 December 2026
+
+Based on TA8BMO All Mode
+github.com/TA8BMO/OpenGD77-TA8BMO
+Based on OpenGD77. Copyright (C) 2019-2024 OpenGD77 firmware developers.
+Copyright (C) 2026 TA8BMO. Original authors and notices retained.
+Modified by Zouboulias Solutions RF Department, 2026-12-26 through 2026-12-29.
+
+Target: TYT MD-UV390 Plus 10W (NOT the 5W model).
+Greek menus, redesigned menu grid and list icons, native-grid glyphs,
+A/B dashboard and VFO styling, display-only battery and temperature filtering,
+RX/TX active focus and timing presentation, theme integration.
+The included source ZIP is the corresponding GR 1.1 Step 13 source archive.
+This is the original raw lab build, not a new firmware compilation; the public
+filename omits the original UNTESTED suffix without changing any bytes.
+
+Binary: ZS_RF_Lab_EL_MD-UV390_PLUS_10W_GR_1.1.bin
+Size: 997988 bytes
+SHA-256: 0e5282a374b2ff27e5e5416ec1668715e40d3956d36cb613dc153309156439c8
+The AMBE codec slot (0x6937C through 0xB1F2B inclusive) is entirely 0xFF.
+No vendor donor file, proprietary AMBE codec or encrypted DFU image is published.
+DMR requires the user's locally acquired donor; the browser prepares the image.
+D-STAR is not included in the upstream source.
+
+The original lab binary was reported working by the project owner on his radio.
+The web firmware loader is still beta; simulated USB transfer tests are not
+an independent hardware qualification. Back up the radio and test on compatible
+hardware only. No warranty. Strictly non-commercial amateur-radio use only.
+
+Source: ZS_RF_Lab_GR_1.1_Step13_VFO_Themes_SOURCE.zip
+Source archive SHA-256: 12eec229352ad6280499307f2155759dc4007f14dee9779a0be25b5cb5b0d809
+See source/opengd77/README.md and included license files in the archive.
+The original OpenGD77, TA8BMO and third-party licenses are available via the
+loader page (../../LICENSE-OpenGD77.txt, ../../LICENSE-TA8BMO.txt,
+../../THIRD_PARTY_LICENSES.txt) and in the source archive.

@@ -1,0 +1,25 @@
+ZS RF Lab International 1.1 — language releases
+TYT MD-UV390 Plus 10W ONLY. Not compatible with 5W.
+Base: exact ZS RF Lab GR 1.1 source, OpenGD77 / TA8BMO All Mode v2.1.
+EN / FR / IT / RU single-language builds, original language tables and
+inline translations, ZS twelve-tile grid, icon sublists, custom A/B/VFO
+presentation, temperature/battery behavior and last-RX time retained.
+New edition labels and international acknowledgements; original licenses retained.
+Compiled with ARM GNU 14.3.Rel1. On 31 December 2026, the owner confirmed
+successful installation, startup and on-device menu display of EN, FR, IT and RU
+on a TYT MD-UV390 Plus 10W. This is a hardware installation/startup check,
+not an exhaustive verification of every RF feature. Binaries unchanged.
+Translation quality and display fit require on-device review; inherited strings
+without localized alternatives can fall back to English.
+Codec region blank; donor preparation and bootloader protocol unchanged.
+GR 1.1 is the previously hardware-tested release, unchanged.
+Chinese firmware is not available; the site supports Chinese independently.
+
+ZS RF Lab EN 1.1 | 996840 bytes | 2584 bytes flash remaining
+SHA-256 5f2020753b57f0c3d7802dd15f54353befe9d6e96462936b819761ef5e04f993
+ZS RF Lab FR 1.1 | 998520 bytes | 904 bytes flash remaining
+SHA-256 15f1e32c2dc49ab92973ccb98f1ac2a516641185d4abc9480418bd6fe8a8f052
+ZS RF Lab IT 1.1 | 997124 bytes | 2300 bytes flash remaining
+SHA-256 805d24d2a9186d5d70e1ddc05e703329b42ecc15315d75e2d9d6f7fea610c6a9
+ZS RF Lab RU 1.1 | 997888 bytes | 1536 bytes flash remaining
+SHA-256 ccfdddfdab34492f3bb08579333453abbc933da2ade6041aca1a7294c1596998
